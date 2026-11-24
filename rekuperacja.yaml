@@ -195,6 +195,9 @@ interval:
                   // [25] wyrzutnia, [26] nawiew, [27] czerpnia: temperatury z AERO zaokraglone do 1 C, okolo T + 45
                   // (korelacja z czujnikami 0,90-1,00, 2026-11-06) - dekodowane, wiec nie zgłaszamy ich zmian.
                   if (typ == 0xE4213E) dekodowany = (k >= 16 && k <= 19) || (k >= 25 && k <= 27);
+                  // 81:77 = echo panelu na nasz zapis parametrow: to wartosci, ktore sami wyslalismy z HA (tryb,
+                  // predkosci), wiec cala tresc jest znana i nie zglaszamy jej zmian (2026-11-24).
+                  if (typ == 0x81773E) dekodowany = true;
                   // [28] bit 0x02 w E4:21: znacznik progu czerpni ok. -3,3 C, przeskakuje bez histerezy i nic nie zmienia
                   // (2026-11-08). Pozostale bity tego bajtu zglaszamy dalej - moze sie tam pokazac odmrazanie.
                   uint8_t maska = (k == 28 && (typ == 0xE42163 || typ == 0xE4213E)) ? 0xFD : 0xFF;

@@ -277,7 +277,8 @@ Wartość to `n + 2000` w zapisie 7-bitowym; `5D:5F` oznacza brak parametru.
 - Bit 0x08 bajtu [28] stanu ustawia w ramce panelu [11] = `0x20`. Możliwe, że to by-pass.
 - Większość parametrów panelu 00:00–00:28 i pozostałe bajty ramki stanu.
 
-Nowe wartości pokazuje `sensor.rekuperacja_nieznana_zmiana_c14`.
+Nowe wartości pokazuje `sensor.rekuperacja_nieznana_zmiana_c14`. Zmian w odpowiedzi panelu na
+zapis parametrów (`81:77`) firmware tam nie zgłasza, bo to echo wartości wysłanych z HA.
 
 ## Licencja i odpowiedzialność
 
