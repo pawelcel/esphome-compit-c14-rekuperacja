@@ -270,7 +270,9 @@ Wartość to `n + 2000` w zapisie 7-bitowym; `5D:5F` oznacza brak parametru.
 
 ## Czego jeszcze nie wiadomo
 
-- Jak na magistrali wygląda odmrażanie. Nie wystąpiło jeszcze przy −7,2 °C na czerpni.
+- Jak na magistrali wygląda odmrażanie. Nie wystąpiło jeszcze przy −10 °C na czerpni, gdy wyrzutnia
+  miała 1,4 °C: wentylatory pracowały bez zmian, a nawiew nie spadł poniżej 14,6 °C. Szron powstaje
+  dopiero przy wyrzutni poniżej 0 °C, więc odmrażanie pojawi się pewnie przy mocniejszym mrozie.
 - Co robi polecenie `0x54`.
 - Znaczenie bitu 0x02 w bajcie [28]: przełącza się przy czerpni ok. −3,3 °C i nie zmienia pracy
   wentylatorów, a firmware pomija go w „Nieznanej zmianie C14”.
